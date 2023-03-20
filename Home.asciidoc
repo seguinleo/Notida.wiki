@@ -1,0 +1,33 @@
+How to write rich text with Markdown:
+
+Title (1,2,3)
+#
+##
+###
+
+Bold
+**text**
+
+Italic
+_text_
+
+List
+-
+-
+-
+1.
+2.
+3.
+*
+*
+*
+
+Checkbox
+- [ ]
+- [x]
+
+Link
+[text](URL)
+
+Image
+![](URL)
