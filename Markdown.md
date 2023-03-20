@@ -35,3 +35,10 @@
 
 ## Image:
 ``![text](URL)``
+
+## Codeblock
+```
+|```
+|code
+|```
+```
