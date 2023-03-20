@@ -1,17 +1,17 @@
 How to write rich text with Markdown:
 
-Title (1,2,3)
+Title (1,2,3):
 #
 ##
 ###
 
-Bold
+Bold:
 **text**
 
-Italic
+Italic:
 _text_
 
-List
+List:
 -
 -
 -
@@ -22,12 +22,12 @@ List
 *
 *
 
-Checkbox
+Checkbox:
 - [ ]
 - [x]
 
-Link
+Link:
 [text](URL)
 
-Image
-![](URL)
+Image:
+![text](URL)
