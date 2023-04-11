@@ -43,11 +43,13 @@
 ## Codeblock:
 ```
 ` ` `
-bloc
+const handle = () {
+  console.log("Hello!");
+};
 ` ` `
 ```
 ```
 ` `
-line
+console.log("Hello!");
 ` `
 ```
