@@ -34,7 +34,7 @@
 ``[text](URL)``
 
 ## Image:
-``![text](URL)``
+``![alt](URL)``
 
 ## Line:
 ``---``
@@ -43,8 +43,8 @@
 ## Code:
 ```
 ` ` `
-const handle = () {
-  console.log("Hello!");
+const handle = async (e) => {
+  console.log(e);
 };
 ` ` `
 ```
