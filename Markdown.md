@@ -16,9 +16,7 @@
 -
 -
 -
-1.
-2.
-3.
+or
 *
 *
 *
@@ -38,9 +36,9 @@
 
 ## Line:
 ``---``
-``___``
 
 ## Code:
+### bloc:
 ```
 ` ` `
 const handle = async (e) => {
@@ -48,6 +46,7 @@ const handle = async (e) => {
 };
 ` ` `
 ```
+### inline:
 ```
 ` `
 console.log("Hello!");
