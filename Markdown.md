@@ -40,7 +40,7 @@
 ``---``
 ``___``
 
-## Codeblock:
+## Code:
 ```
 ` ` `
 const handle = () {
