@@ -1,5 +1,8 @@
 # How to write rich text with Markdown:
 
+## New line
+Press enter twice or write 2 spaces at end of line
+
 ## Title:
 ``# title1``
 ``## title2``
@@ -34,7 +37,7 @@ or
 ## Image:
 ``![alt](URL)``
 
-## Line:
+## Horizontal line:
 ``---``
 
 ## Code:
