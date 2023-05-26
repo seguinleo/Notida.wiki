@@ -12,7 +12,7 @@ Press enter twice or write 2 spaces at end of line
 ``**text**``
 
 ## Italic:
-``_text_``
+``*text*``
 
 ## List:
 ```
