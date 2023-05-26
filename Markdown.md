@@ -1,6 +1,6 @@
 # How to write rich text with Markdown:
 
-## New line
+## New line:
 Press enter twice or write 2 spaces at end of line
 
 ## Title:
