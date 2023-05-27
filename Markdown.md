@@ -38,7 +38,7 @@ or
 ``![alt](URL)``
 
 ## Horizontal line:
-``---``
+``___``
 
 ## Code:
 ### bloc:
