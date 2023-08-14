@@ -1,7 +1,7 @@
 # How to write rich text with Markdown:
 
 ## New line:
-Press enter twice or write 2 spaces at end of line
+Press enter twice or write 2 spaces at end of line.
 
 ## Title:
 ``# title1``
@@ -19,7 +19,9 @@ Press enter twice or write 2 spaces at end of line
 -
 -
 -
+
 or
+
 *
 *
 *
@@ -27,21 +29,23 @@ or
 
 ## Checkbox:
 ```
-- [ ]
-- [x]
+- [ ] unchecked
+- [x] checked
 ```
 
 ## Link:
-``[text](URL)``
+``[text](https://URL)``
 
 ## Image:
-``![alt](URL)``
+``![alt](https://URL)``
+
+Not all images can be displayed, it depends on the security policy of the hosting site (CORS).
 
 ## Horizontal line:
 ``___``
 
 ## Code:
-### bloc:
+### block:
 ```
 ` ` `
 const handle = async (e) => {
