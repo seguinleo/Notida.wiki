@@ -1,9 +1,9 @@
 # How to write rich text with Markdown:
 
 ## New line:
-Press enter twice or write 2 spaces at end of line.
+Press Enter twice at the end of the line.
 
-## Title:
+## Titles:
 ``# title1``
 ``## title2``
 ``### title3``
@@ -14,17 +14,12 @@ Press enter twice or write 2 spaces at end of line.
 ## Italic:
 ``*text*``
 
-## List:
+## Lists:
 ```
--
--
--
-
-or
-
-*
-*
-*
+- list
+- list
+- list
+    - sublist
 ```
 
 ## Checkbox:
@@ -47,11 +42,11 @@ Not all images can be displayed, it depends on the security policy of the hostin
 ## Code:
 ### block:
 ```
-` ` `
+`` ` ` `
 const handle = async (e) => {
   console.log(e);
 };
-` ` `
+`` ` ` `
 ```
 ### inline:
 ```
