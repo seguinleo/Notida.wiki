@@ -42,5 +42,4 @@ Not all images can be displayed, it depends on the security policy of the hostin
 ## Code:
 ### block: ```
 
-### inline:
-``
+### inline: ``
