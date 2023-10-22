@@ -42,11 +42,11 @@ Not all images can be displayed, it depends on the security policy of the hostin
 ## Code:
 ### block:
 ```
-`` ` ` `
+`` ` ` ` ``
 const handle = async (e) => {
   console.log(e);
 };
-`` ` ` `
+`` ` ` ` ``
 ```
 ### inline:
 ```
