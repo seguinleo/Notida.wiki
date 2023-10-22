@@ -40,8 +40,7 @@ Not all images can be displayed, it depends on the security policy of the hostin
 ``___``
 
 ## Code:
-### block:
-```
+### block: ```
 
 ### inline:
 ``
