@@ -1,8 +1,5 @@
 # How to write rich text with Markdown:
 
-## New line:
-Press Enter twice at the end of the line.
-
 ## Titles:
 ``# title1``
 ``## title2``
@@ -14,12 +11,22 @@ Press Enter twice at the end of the line.
 ## Italic:
 ``*text*``
 
+## Strikethrough
+``~~text~~``
+
 ## Lists:
 ```
 - list
 - list
 - list
     - sublist
+```
+
+## Table
+```
+| a     | b     | c     |
+|:------|:-----:|------:|
+| 100   | 120   | 140   |
 ```
 
 ## Checkbox:
@@ -32,7 +39,7 @@ Press Enter twice at the end of the line.
 ``[text](https://URL)``
 
 ## Image:
-``![alt](https://URL)``
+``![alt](https://URL =100x80)``
 
 Not all images can be displayed, it depends on the security policy of the hosting site (CORS).
 
