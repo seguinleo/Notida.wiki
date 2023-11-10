@@ -1,4 +1,4 @@
-# How to write rich text with Markdown:
+# How to write rich text with Markdown/HTML:
 
 ## Titles:
 ``# title1``
@@ -11,8 +11,22 @@
 ## Italic:
 ``*text*``
 
-## Strikethrough
+## Strikethrough:
 ``~~text~~``
+
+## Highlight:
+``<mark>text</mark>``
+
+## Small text:
+``<small>text</small>``
+
+## Maths:
+``<var>a<sup>2</sup></var> + <var>b<sup>2</sup></var> = <var>c<sup>2</sup></var>``
+
+## Progress bar:
+``<progress max="100" value="10">10%</progress>``
+
+and other [HTML tags](https://www.w3schools.com/tags/default.asp)
 
 ## Lists:
 ```
@@ -22,7 +36,7 @@
     - sublist
 ```
 
-## Table
+## Table:
 ```
 | a     | b     | c     |
 |:------|:-----:|------:|
