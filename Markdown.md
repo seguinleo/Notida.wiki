@@ -1,12 +1,9 @@
 # How to write rich text with Markdown/HTML:
 
-## Titles:
-``# title1``
-``## title2``
-``### title3``
-
-## Bold:
-``**text**``
+## Title:
+``# title1`` or ``<h1>``
+``## title2`` or ``<h2>``
+``### title3`` or ``<h3>``
 
 ## Italic:
 ``*text*``
@@ -26,7 +23,13 @@
 ## Progress bar:
 ``<progress max="100" value="10">10%</progress>``
 
-and other [HTML tags](https://www.w3schools.com/tags/default.asp)
+## Details:
+```
+<details>
+  <summary>Details</summary>
+  text
+</details>
+```
 
 ## Lists:
 ```
@@ -55,10 +58,11 @@ and other [HTML tags](https://www.w3schools.com/tags/default.asp)
 ## Image:
 ``![alt](https://URL =100x80)``
 
-Not all images can be displayed, it depends on the security policy of the hosting site (CORS).
+> [!NOTE]
+> Not all images can be displayed, it depends on the security policy of the hosting site (CORS).
 
 ## Horizontal line:
-``___``
+``___`` or ``<hr>``
 
 ## Code:
 ### block: ```
