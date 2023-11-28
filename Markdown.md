@@ -70,3 +70,6 @@
 ### block: ```
 
 ### inline: ``
+
+# CSS Classes
+``.italic, .underline, .strikethrough, .align-left, .align-center, .align-right, .align-justify``
