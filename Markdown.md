@@ -71,5 +71,8 @@
 
 ### inline: ``
 
+> [!NOTE]
+> The following HTML tags are disabled: ``?xml, !doctype, audio, base, body, button, canvas, comment, div, embed, footer, form, head, header, html, iframe, link, listing, main, map, marquee, math, meta, nav, noscript, object, output, plaintext, script, search, section, select, style, textarea, title, video, xmp``
+
 # CSS Classes
 ``.italic, .underline, .strikethrough, .align-left, .align-center, .align-right, .align-justify``
