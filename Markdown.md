@@ -50,3 +50,12 @@
 ### block: ```
 
 ### inline: ``
+
+# HTML5 is also supported!
+``<small>``, ``<progress>``, ``<details>``, ``<mark>``, etc.
+
+> [!NOTE]
+> Dangerous tags like ``<script>`` or ``meta`` are obviously disabled.
+
+## Some CSS classes available
+.bold, .italic, .underline, .strikethrough, .align-left, .align-center, .align-right, .align-justify
