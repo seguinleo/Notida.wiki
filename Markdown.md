@@ -1,6 +1,6 @@
 # How to write rich text with Markdown:
 
-## Title:
+## Titles:
 ``# title1``
 
 ``## title2``
@@ -28,7 +28,7 @@
 | 100   | 120   | 140   |
 ```
 
-## Checkbox:
+## Checkboxes:
 ```
 - [ ] unchecked
 - [x] checked
@@ -37,7 +37,7 @@
 ## Link:
 ``[text](https://URL)``
 
-## Image:
+## Images:
 ``![alt](https://URL =100x80)``
 
 > [!NOTE]
@@ -58,6 +58,7 @@
 > Dangerous tags like ``<script>``, ``<meta>`` and ``on...=`` attr are obviously disabled.
 
 ## Some CSS classes available
-.bold, .italic, .underline, .strikethrough, .align-left, .align-center, .align-right, .align-justify
+``.bold``, ``.italic``, ``.underline``, ``.strikethrough``, ``.align-left``, ``.align-center``, ``.align-right``, ``.align-justify``
 
 ## You can also use FontAwesome icons
+``<i class="fa-solid fa-house"></i>``
