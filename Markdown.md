@@ -37,7 +37,7 @@
 ## Link:
 ``[text](https://URL)``
 
-## Images:
+## Images (jpg, png, gif, etc.):
 ``![alt](https://URL =100x80)``
 
 > [!NOTE]
@@ -52,13 +52,13 @@
 ### inline: ``
 
 # HTML5 is also supported!
-``<small>``, ``<progress>``, ``<details>``, ``<mark>``, etc.
+``<small>``, ``<progress>``, ``<details>``, ``<mark>``, ``<kbd>``, etc.
 
 > [!NOTE]
 > Dangerous tags like ``<script>``, ``<meta>`` and ``on...=`` attr are obviously disabled.
 
 ## Some CSS classes available
-``.bold``, ``.italic``, ``.underline``, ``.strikethrough``, ``.align-left``, ``.align-center``, ``.align-right``, ``.align-justify``
+``.bold``, ``.italic``, ``.underline``, ``.strikethrough``, ``.align-left``, ``.align-center``, ``.align-right``, ``.align-justify``, ``.float-left``, ``.float-right``, ``.d-block``, ``.d-inline``, ``.d-inline-block``
 
 ## You can also use FontAwesome icons
 ``<i class="fa-solid fa-house"></i>``
