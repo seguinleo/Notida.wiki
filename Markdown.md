@@ -58,7 +58,7 @@
 > Dangerous tags like ``<script>``, ``<meta>`` and ``on...=`` attr are obviously disabled.
 
 ## Some CSS classes available
-``.bold``, ``.italic``, ``.underline``, ``.strikethrough``, ``.align-left``, ``.align-center``, ``.align-right``, ``.align-justify``, ``.float-left``, ``.float-right``, ``.d-block``, ``.d-inline``, ``.d-inline-block``
+``.bold``, ``.italic``, ``.underline``, ``.strikethrough``, ``.align-left``, ``.align-center``, ``.align-right``, ``.align-justify``, ``.float-left``, ``.float-right``, ``.d-block``, ``.d-inline``, ``.d-inline-block``, ``.d-none``, etc.
 
 ## You can also use FontAwesome icons
 ``<i class="fa-solid fa-house"></i>``
