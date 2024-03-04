@@ -1,5 +1,7 @@
 # How to write rich text with Markdown:
 
+[Marked demo](https://marked.js.org/demo/)
+
 ## Titles:
 ``# title1``
 
@@ -21,6 +23,9 @@
     - sublist
 ```
 
+## Blockquotes
+> text
+
 ## Table:
 ```
 | a     | b     | c     |
@@ -38,7 +43,7 @@
 ``[text](https://URL)``
 
 ## Images (jpg, png, gif, etc.):
-``![alt](https://URL =100x80)``
+``![alt](https://URL/img.png)``
 
 > [!NOTE]
 > Not all images can be displayed, it depends on the security policy of the hosting site (CORS).
