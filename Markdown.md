@@ -9,6 +9,9 @@
 
 ``### title3``
 
+## Bold
+``**text**``
+
 ## Italic:
 ``*text*``
 
