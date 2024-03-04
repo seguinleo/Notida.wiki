@@ -23,7 +23,7 @@
     - sublist
 ```
 
-## Blockquotes
+## Blockquotes:
 ``> text``
 
 ## Table:
