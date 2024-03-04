@@ -9,7 +9,7 @@
 
 ``### title3``
 
-## Bold
+## Bold:
 ``**text**``
 
 ## Italic:
