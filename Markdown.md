@@ -9,13 +9,13 @@
 
 ``### title3``
 
-## Bold:
+## Bold text:
 ``**text**``
 
-## Italic:
+## Italic text:
 ``*text*``
 
-## Strikethrough:
+## Strikethrough text:
 ``~~text~~``
 
 ## Lists:
@@ -29,7 +29,7 @@
 ## Blockquotes:
 ``> text``
 
-## Table:
+## Tables:
 ```
 | a     | b     | c     |
 |:------|:-----:|------:|
@@ -42,16 +42,16 @@
 - [x] checked
 ```
 
-## Link:
+## Links:
 ``[text](https://URL)``
 
-## Images (jpg, png, gif, etc.):
+## Images:
 ``![alt](https://URL/img.png)``
 
 > [!NOTE]
-> Not all images can be displayed, it depends on the security policy of the hosting site (CORS).
+> Not all images can be displayed, it depends on the security policy of the hosting site.
 
-## Horizontal line:
+## Horizontal lines:
 ``___``
 
 ## Code:
@@ -60,13 +60,11 @@
 ### inline: ``
 
 # HTML5 is also supported!
+
 ``<small>``, ``<progress>``, ``<details>``, ``<mark>``, ``<kbd>``, etc.
 
-> [!NOTE]
-> Dangerous tags like ``<script>``, ``<meta>`` and ``on...=`` attr are obviously disabled.
-
 ## Some CSS classes available
-``.bold``, ``.italic``, ``.underline``, ``.strikethrough``, ``.align-left``, ``.align-center``, ``.align-right``, ``.align-justify``, ``.float-left``, ``.float-right``, ``.d-block``, ``.d-inline``, ``.d-inline-block``, ``.d-none``, ``.txt-red``, ``.txt-green``, ``.txt-blue``, ``.txt-pink``, ``.txt-yellow``
+``.bold``, ``.italic``, ``.underline``, ``.strikethrough``, ``.align-left``, ``.align-center``, ``.align-right``, ``.align-justify``, ``.float-left``, ``.float-right``, ``.d-block``, ``.d-grid``, ``.d-table``, ``.d-flex``, ``.d-inline-flex``, ``.d-inline``, ``.d-inline-block``, ``.d-none``, ``.justify-content-center``, ``.align-items-center``, ``.txt-red``, ``.txt-green``, ``.txt-blue``, ``.txt-pink``, ``.txt-yellow``
 
 ## You can also use FontAwesome solid icons
 ``<i class="fa-solid fa-house"></i>``
