@@ -59,6 +59,9 @@
 
 ### inline: ``
 
+## Math expressions (katex)
+``katex: $c = \pm\sqrt{a^2 + b^2}$``
+
 # HTML5 is also supported!
 
 ``<small>``, ``<progress>``, ``<details>``, ``<mark>``, ``<kbd>``, etc.
