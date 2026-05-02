@@ -48,6 +48,8 @@
 ## Images:
 ``![alt](https://URL/img.png)``
 
+to resize, use ``<img width="" height="">``
+
 > [!NOTE]
 > Not all images can be displayed, it depends on the security policy of the hosting site.
 
@@ -61,6 +63,12 @@
 
 ## Math expressions (katex)
 ``katex: $c = \pm\sqrt{a^2 + b^2}$``
+
+```
+$$
+e^{i \theta} = \cos(\theta) + i \sin(\theta)
+$$
+```
 
 # HTML5 is also supported!
 
