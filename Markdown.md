@@ -79,6 +79,3 @@ $$
 
 ## CSS classes
 ``.bold``, ``.italic``, ``.underline``, ``.strikethrough``, ``.align-left``, ``.align-center``, ``.align-right``, ``.align-justify``, ``.float-left``, ``.float-right``, ``.d-block``, ``.d-grid``, ``.d-table``, ``.d-flex``, ``.d-inline-flex``, ``.d-inline``, ``.d-inline-block``, ``.d-none``, ``.justify-content-center``, ``.align-items-center``, ``.txt-red``, ``.txt-green``, ``.txt-blue``, ``.txt-pink``, ``.txt-yellow``, ``.txt-small``
-
-## You can also use FontAwesome solid icons
-``<i class="fa-solid fa-house"></i>``
